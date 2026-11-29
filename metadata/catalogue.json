@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "dataset": "sjonabok-data-vinciolo1589",
+  "source_url": "https://maca.contentdm.oclc.org/digital/collection/p16245coll11/id/62566",
+  "object": {
+    "code": "vinciolo1589",
+    "title": "Les Singuliers et Nouveaux Pourtraicts",
+    "author": "Federico de Vinciolo",
+    "publisher": "Eleazaro Thomysi (stated imprint)",
+    "place": "Turin (stated imprint)",
+    "year": 1589,
+    "first_edition": 1587,
+    "holder": "Clark Art Institute",
+    "accession": "62566",
+    "record_url": "https://maca.contentdm.oclc.org/digital/collection/p16245coll11/id/62566",
+    "rights": "Public-domain designs. Source scans are linked.",
+    "kind": "printed pattern book (woodcut)",
+    "status": "First pass · 41 draft grids",
+    "work_group": "vinciolo-singuliers",
+    "notes": "This is the Clark Art Institute copy cited in the CEPR concordance, with the imprint dated 1589. Its first title page is missing. The local holding record is linked alongside the full Archive scan."
+  },
+  "overview": {
+    "archive_page_count": 128,
+    "eligible_design_pages": 63,
+    "archive_date_as_listed": "1589"
+  },
+  "references": [
+    {
+      "url": "https://maca.contentdm.oclc.org/digital/collection/p16245coll11/id/62566",
+      "description": [
+        "First published in two volumes in Paris in 1587",
+        "CAI copy lacks 1st t.p.; sig. m is t.p",
+        "Preface: Advertissement av lectevr par la seignevr Federic de Vinciolo",
+        "Lötz, H., Bibliographie der Modelbücher, no. 111[ell]"
+      ]
+    },
+    {
+      "title": "Vinciolo—36 Years",
+      "url": "https://archive.org/details/Vinciolo36Years3",
+      "year": 2016,
+      "role": "secondary chart reference",
+      "scope": "CEPR re-chartings and historical folio concordance. The candidate ledger lists the references for the 1589 Clark copy."
+    }
+  ],
+  "provenance": [],
+  "exhibition_history": [],
+  "catalogue_raisonne": [],
+  "linked_records": [
+    {
+      "url": "https://archive.org/details/lessingvliersetn00vinc",
+      "role": "exact source scan"
+    },
+    {
+      "url": "https://archive.org/details/viniolo1589lessingvliersclark",
+      "role": "Bibliographic pointer to the full Clark scan"
+    }
+  ],
+  "gallery_source": {
+    "source_type": "Original edition scan",
+    "year": 1589,
+    "title": "Les Singuliers et Nouveaux Pourtraicts",
+    "url": "https://archive.org/details/lessingvliersetn00vinc",
+    "scope": "The linked 1589 scan from Clark Art Institute is the source of the first-pass grids."
+  }
+}

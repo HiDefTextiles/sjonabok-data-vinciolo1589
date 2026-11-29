@@ -1,0 +1,70 @@
+{
+  "title": "Les singvliers et novveavx povrtraicts",
+  "creator": "Vinciolo, Federico de, fl. 1587-1599",
+  "subject": [
+    "Lace and lace making -- Patterns",
+    "Decoration and ornament, Renaissance",
+    "Embroidery -- Patterns"
+  ],
+  "description": [
+    "First published in two volumes in Paris in 1587",
+    "CAI copy lacks 1st t.p.; sig. m is t.p",
+    "Preface: Advertissement av lectevr par la seignevr Federic de Vinciolo",
+    "Lötz, H., Bibliographie der Modelbücher, no. 111[ell]"
+  ],
+  "publisher": "A Thvrin, Par Eleazaro Thomysi",
+  "date": "1589",
+  "language": "fre",
+  "page-progression": "lr",
+  "sponsor": "Federally funded with LSTA funds through the Massachusetts Board of Library Commissioners",
+  "contributor": "Sterling and Francine Clark Art Institute Library",
+  "scanningcenter": "boston",
+  "mediatype": "texts",
+  "collection": [
+    "clarkartinstitutelibrary",
+    "regionaldigitizationmass",
+    "americana"
+  ],
+  "shiptracking": "LSTA Clark 4/8/13 Box 1",
+  "call_number": "NK9405 V55 1589",
+  "repub_state": "4",
+  "updatedate": [
+    "2013-04-08 15:52:16",
+    "2013-05-01 17:33:29"
+  ],
+  "updater": [
+    "associate-nicholas-delancey",
+    "associate-nicholas-delancey"
+  ],
+  "publicdate": "2013-04-08 15:52:21",
+  "scanner": "scribe11.boston.archive.org",
+  "notes": "No table-of-contents pages found. No copyright page found. No title page found.",
+  "repub_seconds": "199",
+  "ppi": "400",
+  "camera": "Canon EOS 5D Mark II",
+  "operator": "associate-nicholas-delancey@archive.org",
+  "scandate": "20130410171551",
+  "republisher": "associate-alex-johnson@archive.org",
+  "imagecount": "128",
+  "identifier-ark": "ark:/13960/t57d4ff06",
+  "curation": "[curator]associate-manuel-dennis@archive.org[/curator][date]20130411183213[/date][state]approved[/state][comment]199[/comment]",
+  "identifier": "lessingvliersetn00vinc",
+  "uploader": "associate-nicholas-delancey@archive.org",
+  "addeddate": "2013-05-01 17:33:29",
+  "identifier-access": "http://archive.org/details/lessingvliersetn00vinc",
+  "scanfee": "125",
+  "sponsordate": "20130430",
+  "year": "1589",
+  "backup_location": "ia905609_6",
+  "openlibrary_edition": "OL25513466M",
+  "openlibrary_work": "OL16892489W",
+  "external-identifier": "urn:oclc:record:1048241907",
+  "references": "Lötz, H., Bibliographie der Modelbücher, no. 111[ell]",
+  "republisher_operator": "associate-alex-johnson@archive.org",
+  "republisher_date": "20130411155118",
+  "foldoutcount": "0",
+  "ocr_module_version": "0.0.21",
+  "ocr_converted": "abbyy-to-hocr 1.1.37",
+  "page_number_confidence": "0",
+  "page_number_module_version": "1.0.3"
+}

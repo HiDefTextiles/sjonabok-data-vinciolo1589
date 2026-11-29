@@ -1,0 +1,4516 @@
+{
+  "toolkit_revision": "b01139c3b76e56953350c69b91016346e196ed89",
+  "archive_item": "lessingvliersetn00vinc",
+  "pages": [
+    {
+      "page": "n0",
+      "scan_page_type": "Color Card",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n0/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1648,
+        2281
+      ],
+      "status": "incomplete",
+      "error": "Command '['python', '-c', 'import cv2,runpy;cv2.setNumThreads(1);runpy.run_path(\"/workspace/sjonabok/books/woodcut.py\",run_name=\"__main__\")', '/tmp/sjonabok-vinciolo-clark/vinciolo1589/n0.jpg', '/tmp/sjonabok-vinciolo-clark/vinciolo1589/drafts']' timed out after 35 seconds",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n1",
+      "scan_page_type": "Cover",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n1/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n2",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n2/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2131
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n3",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n3/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2184
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n4",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n4/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1539,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n4_b1",
+          "box": [
+            0,
+            383,
+            1283,
+            1348
+          ],
+          "angle": -0.10000000000000853,
+          "rows": 4,
+          "cols": 27,
+          "pitch_x": 47.07,
+          "pitch_y": 47.07,
+          "threshold": 0.62,
+          "uncertain": 12,
+          "fill": 0.222,
+          "review_selected": false
+        },
+        {
+          "name": "n4_b2",
+          "box": [
+            0,
+            383,
+            1283,
+            1348
+          ],
+          "angle": -0.10000000000000853,
+          "rows": 4,
+          "cols": 27,
+          "pitch_x": 47.07,
+          "pitch_y": 47.07,
+          "threshold": 0.62,
+          "uncertain": 35,
+          "fill": 0.787,
+          "review_selected": false
+        },
+        {
+          "name": "n4_b3",
+          "box": [
+            0,
+            383,
+            1283,
+            1348
+          ],
+          "angle": -0.10000000000000853,
+          "rows": 4,
+          "cols": 25,
+          "pitch_x": 47.07,
+          "pitch_y": 47.07,
+          "threshold": 0.62,
+          "uncertain": 26,
+          "fill": 0.76,
+          "review_selected": false
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n5",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n5/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "status": "incomplete",
+      "error": "Command '['python', '-c', 'import cv2,runpy;cv2.setNumThreads(1);runpy.run_path(\"/workspace/sjonabok/books/woodcut.py\",run_name=\"__main__\")', '/tmp/sjonabok-vinciolo-clark/vinciolo1589/n5.jpg', '/tmp/sjonabok-vinciolo-clark/vinciolo1589/drafts']' timed out after 35 seconds",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n6",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n6/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n6_b1",
+          "box": [
+            148,
+            168,
+            1325,
+            296
+          ],
+          "angle": -0.3000000000000078,
+          "rows": 4,
+          "cols": 40,
+          "pitch_x": 29.37,
+          "pitch_y": 29.37,
+          "threshold": 0.443,
+          "uncertain": 53,
+          "fill": 0.444,
+          "review_selected": false
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n7",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n7/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1512,
+        2079
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n8",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n8/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n8_b1",
+          "box": [
+            93,
+            324,
+            1429,
+            1685
+          ],
+          "angle": -0.6000000000000068,
+          "rows": 60,
+          "cols": 68,
+          "pitch_x": 19.65,
+          "pitch_y": 19.65,
+          "threshold": 0.322,
+          "uncertain": 555,
+          "fill": 0.743,
+          "review_selected": false
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n9",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n9/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n9_b1",
+          "box": [
+            92,
+            331,
+            1511,
+            1740
+          ],
+          "angle": -2.5,
+          "rows": 155,
+          "cols": 170,
+          "pitch_x": 8.33,
+          "pitch_y": 8.33,
+          "threshold": 0.686,
+          "uncertain": 6499,
+          "fill": 0.578,
+          "review_selected": false
+        },
+        {
+          "name": "n9_b2",
+          "box": [
+            92,
+            331,
+            1511,
+            1740
+          ],
+          "angle": -2.5,
+          "rows": 4,
+          "cols": 170,
+          "pitch_x": 8.33,
+          "pitch_y": 8.33,
+          "threshold": 0.686,
+          "uncertain": 190,
+          "fill": 0.141,
+          "review_selected": false
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n10",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n10/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n10_b1",
+          "box": [
+            79,
+            339,
+            1460,
+            1527
+          ],
+          "angle": 0.599999999999989,
+          "rows": 28,
+          "cols": 34,
+          "pitch_x": 34.95,
+          "pitch_y": 34.95,
+          "threshold": 0.259,
+          "uncertain": 173,
+          "fill": 0.599,
+          "review_selected": false
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n11",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n11/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1498,
+        2072
+      ],
+      "candidates": [
+        {
+          "name": "n11_b1",
+          "box": [
+            47,
+            228,
+            1498,
+            1753
+          ],
+          "angle": -2.5,
+          "rows": 106,
+          "cols": 119,
+          "pitch_x": 12.14,
+          "pitch_y": 12.14,
+          "threshold": 0.706,
+          "uncertain": 2129,
+          "fill": 0.583,
+          "review_selected": false
+        },
+        {
+          "name": "n11_b2",
+          "box": [
+            47,
+            228,
+            1498,
+            1753
+          ],
+          "angle": -2.5,
+          "rows": 19,
+          "cols": 119,
+          "pitch_x": 12.14,
+          "pitch_y": 12.14,
+          "threshold": 0.706,
+          "uncertain": 312,
+          "fill": 0.181,
+          "review_selected": false
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n12",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n12/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n12_b1",
+          "box": [
+            79,
+            325,
+            1437,
+            1789
+          ],
+          "angle": -0.15000000000000835,
+          "rows": 67,
+          "cols": 65,
+          "pitch_x": 19.84,
+          "pitch_y": 19.84,
+          "threshold": 0.302,
+          "uncertain": 534,
+          "fill": 0.673,
+          "review_selected": false
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n13",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n13/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "status": "incomplete",
+      "error": "Command '['python', '-c', 'import cv2,runpy;cv2.setNumThreads(1);runpy.run_path(\"/workspace/sjonabok/books/woodcut.py\",run_name=\"__main__\")', '/tmp/sjonabok-vinciolo-clark/vinciolo1589/n13.jpg', '/tmp/sjonabok-vinciolo-clark/vinciolo1589/drafts']' timed out after 35 seconds",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n14",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n14/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n14_b1",
+          "box": [
+            75,
+            328,
+            1438,
+            1641
+          ],
+          "angle": -0.15000000000000835,
+          "rows": 40,
+          "cols": 44,
+          "pitch_x": 29.74,
+          "pitch_y": 29.74,
+          "threshold": 0.278,
+          "uncertain": 314,
+          "fill": 0.606,
+          "review_selected": false
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n15",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n15/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n15_b1",
+          "box": [
+            76,
+            385,
+            1425,
+            1744
+          ],
+          "angle": -1.2000000000000046,
+          "rows": 100,
+          "cols": 110,
+          "pitch_x": 12.25,
+          "pitch_y": 12.25,
+          "threshold": 0.671,
+          "uncertain": 3194,
+          "fill": 0.428,
+          "review_selected": false
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n16",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n16/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n16_b1",
+          "box": [
+            63,
+            270,
+            1387,
+            1641
+          ],
+          "angle": 0.49999999999998934,
+          "rows": 38,
+          "cols": 56,
+          "pitch_x": 20.32,
+          "pitch_y": 20.32,
+          "threshold": 0.333,
+          "uncertain": 344,
+          "fill": 0.734,
+          "review_selected": false
+        },
+        {
+          "name": "n16_b2",
+          "box": [
+            63,
+            270,
+            1387,
+            1641
+          ],
+          "angle": 0.49999999999998934,
+          "rows": 18,
+          "cols": 60,
+          "pitch_x": 20.32,
+          "pitch_y": 20.32,
+          "threshold": 0.333,
+          "uncertain": 122,
+          "fill": 0.777,
+          "review_selected": false
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n17",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n17/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n17_b1",
+          "box": [
+            83,
+            277,
+            1454,
+            1771
+          ],
+          "angle": -2.5,
+          "rows": 13,
+          "cols": 129,
+          "pitch_x": 10.72,
+          "pitch_y": 10.72,
+          "threshold": 0.69,
+          "uncertain": 649,
+          "fill": 0.458,
+          "review_selected": false
+        },
+        {
+          "name": "n17_b2",
+          "box": [
+            83,
+            277,
+            1454,
+            1771
+          ],
+          "angle": -2.5,
+          "rows": 118,
+          "cols": 129,
+          "pitch_x": 10.72,
+          "pitch_y": 10.72,
+          "threshold": 0.69,
+          "uncertain": 4064,
+          "fill": 0.709,
+          "review_selected": false
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n18",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n18/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n18_b1",
+          "box": [
+            36,
+            322,
+            1362,
+            1584
+          ],
+          "angle": -0.9500000000000055,
+          "rows": 54,
+          "cols": 63,
+          "pitch_x": 19.4,
+          "pitch_y": 19.4,
+          "threshold": 0.31,
+          "uncertain": 494,
+          "fill": 0.633,
+          "review_selected": false
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n19",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n19/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n19_b1",
+          "box": [
+            132,
+            320,
+            1444,
+            1561
+          ],
+          "angle": -0.8500000000000059,
+          "rows": 115,
+          "cols": 130,
+          "pitch_x": 10.08,
+          "pitch_y": 10.08,
+          "threshold": 0.698,
+          "uncertain": 5572,
+          "fill": 0.57,
+          "review_selected": false
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n20",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n20/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n20_b1",
+          "box": [
+            236,
+            406,
+            1324,
+            1578
+          ],
+          "angle": -0.15000000000000835,
+          "rows": 28,
+          "cols": 27,
+          "pitch_x": 37.53,
+          "pitch_y": 37.53,
+          "threshold": 0.227,
+          "uncertain": 190,
+          "fill": 0.463,
+          "review_selected": false
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n21",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n21/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1530,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n21_b1",
+          "box": [
+            173,
+            391,
+            1448,
+            1631
+          ],
+          "angle": -1.7500000000000027,
+          "rows": 4,
+          "cols": 90,
+          "pitch_x": 14.19,
+          "pitch_y": 14.19,
+          "threshold": 0.69,
+          "uncertain": 55,
+          "fill": 0.1,
+          "review_selected": false
+        },
+        {
+          "name": "n21_b2",
+          "box": [
+            173,
+            391,
+            1448,
+            1631
+          ],
+          "angle": -1.7500000000000027,
+          "rows": 82,
+          "cols": 90,
+          "pitch_x": 14.19,
+          "pitch_y": 14.19,
+          "threshold": 0.69,
+          "uncertain": 2597,
+          "fill": 0.476,
+          "review_selected": false
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n22",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n22/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n23",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n23/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2141
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n24",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n24/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n24_b1",
+          "box": [
+            122,
+            357,
+            1341,
+            1481
+          ],
+          "angle": -0.20000000000000817,
+          "rows": 31,
+          "cols": 41,
+          "pitch_x": 30.33,
+          "pitch_y": 30.33,
+          "threshold": 0.231,
+          "uncertain": 280,
+          "fill": 0.625,
+          "review_selected": false
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n25",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n25/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n25_b1",
+          "box": [
+            164,
+            315,
+            1417,
+            1509
+          ],
+          "angle": -2.45,
+          "rows": 138,
+          "cols": 145,
+          "pitch_x": 8.67,
+          "pitch_y": 8.67,
+          "threshold": 0.71,
+          "uncertain": 4807,
+          "fill": 0.486,
+          "review_selected": false
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n26",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n26/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n26_b1",
+          "box": [
+            171,
+            219,
+            1330,
+            1833
+          ],
+          "angle": 0.29999999999999005,
+          "rows": 28,
+          "cols": 36,
+          "pitch_x": 29.36,
+          "pitch_y": 29.36,
+          "threshold": 0.325,
+          "uncertain": 187,
+          "fill": 0.595,
+          "review_selected": false
+        },
+        {
+          "name": "n26_b2",
+          "box": [
+            171,
+            219,
+            1330,
+            1833
+          ],
+          "angle": 0.29999999999999005,
+          "rows": 4,
+          "cols": 10,
+          "pitch_x": 29.36,
+          "pitch_y": 29.36,
+          "threshold": 0.325,
+          "uncertain": 12,
+          "fill": 0.45,
+          "review_selected": false
+        },
+        {
+          "name": "n26_b3",
+          "box": [
+            171,
+            219,
+            1330,
+            1833
+          ],
+          "angle": 0.29999999999999005,
+          "rows": 8,
+          "cols": 32,
+          "pitch_x": 29.36,
+          "pitch_y": 29.36,
+          "threshold": 0.325,
+          "uncertain": 55,
+          "fill": 0.633,
+          "review_selected": false
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n27",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n27/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "status": "incomplete",
+      "error": "Command '['python', '-c', 'import cv2,runpy;cv2.setNumThreads(1);runpy.run_path(\"/workspace/sjonabok/books/woodcut.py\",run_name=\"__main__\")', '/tmp/sjonabok-vinciolo-clark/vinciolo1589/n27.jpg', '/tmp/sjonabok-vinciolo-clark/vinciolo1589/drafts']' timed out after 35 seconds",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n28",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n28/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n28_b1",
+          "box": [
+            35,
+            332,
+            1380,
+            1653
+          ],
+          "angle": -0.4500000000000073,
+          "rows": 40,
+          "cols": 45,
+          "pitch_x": 28.14,
+          "pitch_y": 28.14,
+          "threshold": 0.188,
+          "uncertain": 387,
+          "fill": 0.614,
+          "review_selected": false
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n29",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n29/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n29_b1",
+          "box": [
+            159,
+            322,
+            1511,
+            1669
+          ],
+          "angle": 0.4499999999999895,
+          "rows": 107,
+          "cols": 113,
+          "pitch_x": 11.84,
+          "pitch_y": 11.84,
+          "threshold": 0.682,
+          "uncertain": 2843,
+          "fill": 0.426,
+          "review_selected": false
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n30",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n30/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n30_b1",
+          "box": [
+            139,
+            247,
+            1327,
+            1819
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 14,
+          "cols": 16,
+          "pitch_x": 78.02,
+          "pitch_y": 78.02,
+          "threshold": 0.525,
+          "uncertain": 13,
+          "fill": 0.612,
+          "review_selected": false
+        },
+        {
+          "name": "n30_b2",
+          "box": [
+            139,
+            247,
+            1327,
+            1819
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 5,
+          "cols": 14,
+          "pitch_x": 78.02,
+          "pitch_y": 78.02,
+          "threshold": 0.525,
+          "uncertain": 18,
+          "fill": 0.371,
+          "review_selected": false
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n31",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n31/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n31_b1",
+          "box": [
+            149,
+            246,
+            1443,
+            1828
+          ],
+          "angle": -1.3000000000000043,
+          "rows": 159,
+          "cols": 130,
+          "pitch_x": 10.0,
+          "pitch_y": 10.0,
+          "threshold": 0.71,
+          "uncertain": 5939,
+          "fill": 0.492,
+          "review_selected": false
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n32",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n32/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n32_b1",
+          "box": [
+            74,
+            324,
+            1443,
+            1785
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 22,
+          "cols": 20,
+          "pitch_x": 61.86,
+          "pitch_y": 61.86,
+          "threshold": 0.153,
+          "uncertain": 164,
+          "fill": 0.436,
+          "review_selected": false
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n33",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n33/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n33_b1",
+          "box": [
+            74,
+            328,
+            1451,
+            1787
+          ],
+          "angle": -1.100000000000005,
+          "rows": 138,
+          "cols": 136,
+          "pitch_x": 10.08,
+          "pitch_y": 10.08,
+          "threshold": 0.655,
+          "uncertain": 6827,
+          "fill": 0.488,
+          "review_selected": false
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n34",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n34/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n34_b1",
+          "box": [
+            84,
+            343,
+            1456,
+            1713
+          ],
+          "angle": -0.20000000000000817,
+          "rows": 27,
+          "cols": 33,
+          "pitch_x": 39.28,
+          "pitch_y": 39.28,
+          "threshold": 0.255,
+          "uncertain": 214,
+          "fill": 0.542,
+          "review_selected": false
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n35",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n35/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1554,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n35_b1",
+          "box": [
+            89,
+            335,
+            1461,
+            1723
+          ],
+          "angle": -0.6500000000000066,
+          "rows": 112,
+          "cols": 124,
+          "pitch_x": 11.22,
+          "pitch_y": 11.22,
+          "threshold": 0.671,
+          "uncertain": 5930,
+          "fill": 0.544,
+          "review_selected": false
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n36",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n36/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n36_b1",
+          "box": [
+            180,
+            373,
+            1265,
+            1734
+          ],
+          "angle": 0.14999999999999059,
+          "rows": 25,
+          "cols": 36,
+          "pitch_x": 29.56,
+          "pitch_y": 29.56,
+          "threshold": 0.325,
+          "uncertain": 120,
+          "fill": 0.69,
+          "review_selected": false
+        },
+        {
+          "name": "n36_b2",
+          "box": [
+            180,
+            373,
+            1265,
+            1734
+          ],
+          "angle": 0.14999999999999059,
+          "rows": 13,
+          "cols": 32,
+          "pitch_x": 29.56,
+          "pitch_y": 29.56,
+          "threshold": 0.325,
+          "uncertain": 88,
+          "fill": 0.594,
+          "review_selected": false
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n37",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n37/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n38",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n38/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n38_b1",
+          "box": [
+            80,
+            328,
+            1375,
+            1565
+          ],
+          "angle": -0.15000000000000835,
+          "rows": 7,
+          "cols": 30,
+          "pitch_x": 41.06,
+          "pitch_y": 41.06,
+          "threshold": 0.267,
+          "uncertain": 45,
+          "fill": 0.495,
+          "review_selected": false
+        },
+        {
+          "name": "n38_b2",
+          "box": [
+            80,
+            328,
+            1375,
+            1565
+          ],
+          "angle": -0.15000000000000835,
+          "rows": 15,
+          "cols": 31,
+          "pitch_x": 41.06,
+          "pitch_y": 41.06,
+          "threshold": 0.267,
+          "uncertain": 159,
+          "fill": 0.572,
+          "review_selected": false
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n39",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n39/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n39_b1",
+          "box": [
+            167,
+            383,
+            1511,
+            1656
+          ],
+          "angle": -1.7000000000000028,
+          "rows": 116,
+          "cols": 136,
+          "pitch_x": 9.98,
+          "pitch_y": 9.98,
+          "threshold": 0.675,
+          "uncertain": 6093,
+          "fill": 0.528,
+          "review_selected": false
+        },
+        {
+          "name": "n39_b2",
+          "box": [
+            167,
+            383,
+            1511,
+            1656
+          ],
+          "angle": -1.7000000000000028,
+          "rows": 4,
+          "cols": 136,
+          "pitch_x": 9.98,
+          "pitch_y": 9.98,
+          "threshold": 0.675,
+          "uncertain": 56,
+          "fill": 0.456,
+          "review_selected": false
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n40",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n40/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n40_b1",
+          "box": [
+            0,
+            306,
+            1511,
+            1784
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 52,
+          "cols": 56,
+          "pitch_x": 27.01,
+          "pitch_y": 27.01,
+          "threshold": 0.506,
+          "uncertain": 299,
+          "fill": 0.417,
+          "review_selected": false
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n41",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n41/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1540,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n41_b1",
+          "box": [
+            155,
+            305,
+            1540,
+            1786
+          ],
+          "angle": 2.4999999999999822,
+          "rows": 108,
+          "cols": 105,
+          "pitch_x": 13.23,
+          "pitch_y": 13.23,
+          "threshold": 0.745,
+          "uncertain": 3372,
+          "fill": 0.404,
+          "review_selected": false
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n42",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n42/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n42_b1",
+          "box": [
+            175,
+            397,
+            1291,
+            1596
+          ],
+          "angle": -0.35000000000000764,
+          "rows": 52,
+          "cols": 50,
+          "pitch_x": 20.22,
+          "pitch_y": 20.22,
+          "threshold": 0.278,
+          "uncertain": 315,
+          "fill": 0.648,
+          "review_selected": false
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n43",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n43/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n43_b1",
+          "box": [
+            194,
+            429,
+            1349,
+            1697
+          ],
+          "angle": 2.4999999999999822,
+          "rows": 4,
+          "cols": 101,
+          "pitch_x": 11.51,
+          "pitch_y": 11.51,
+          "threshold": 0.647,
+          "uncertain": 165,
+          "fill": 0.354,
+          "review_selected": false
+        },
+        {
+          "name": "n43_b2",
+          "box": [
+            194,
+            429,
+            1349,
+            1697
+          ],
+          "angle": 2.4999999999999822,
+          "rows": 98,
+          "cols": 101,
+          "pitch_x": 11.51,
+          "pitch_y": 11.51,
+          "threshold": 0.647,
+          "uncertain": 3642,
+          "fill": 0.461,
+          "review_selected": false
+        },
+        {
+          "name": "n43_b3",
+          "box": [
+            194,
+            429,
+            1349,
+            1697
+          ],
+          "angle": 2.4999999999999822,
+          "rows": 5,
+          "cols": 101,
+          "pitch_x": 11.51,
+          "pitch_y": 11.51,
+          "threshold": 0.647,
+          "uncertain": 82,
+          "fill": 0.374,
+          "review_selected": false
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n44",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n44/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1584,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n44_b1",
+          "box": [
+            0,
+            131,
+            1510,
+            1928
+          ],
+          "angle": -2.5,
+          "rows": 63,
+          "cols": 53,
+          "pitch_x": 28.45,
+          "pitch_y": 28.45,
+          "threshold": 0.51,
+          "uncertain": 382,
+          "fill": 0.45,
+          "review_selected": false
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n45",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n45/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n45_b1",
+          "box": [
+            123,
+            163,
+            1511,
+            1801
+          ],
+          "angle": -2.5,
+          "rows": 18,
+          "cols": 77,
+          "pitch_x": 17.87,
+          "pitch_y": 17.87,
+          "threshold": 0.765,
+          "uncertain": 227,
+          "fill": 0.69,
+          "review_selected": false
+        },
+        {
+          "name": "n45_b2",
+          "box": [
+            123,
+            163,
+            1511,
+            1801
+          ],
+          "angle": -2.5,
+          "rows": 72,
+          "cols": 77,
+          "pitch_x": 17.87,
+          "pitch_y": 17.87,
+          "threshold": 0.765,
+          "uncertain": 1394,
+          "fill": 0.477,
+          "review_selected": false
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n46",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n46/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n46_b1",
+          "box": [
+            135,
+            253,
+            1316,
+            1755
+          ],
+          "angle": -0.35000000000000764,
+          "rows": 41,
+          "cols": 49,
+          "pitch_x": 24.42,
+          "pitch_y": 24.42,
+          "threshold": 0.42,
+          "uncertain": 236,
+          "fill": 0.557,
+          "review_selected": false
+        },
+        {
+          "name": "n46_b2",
+          "box": [
+            135,
+            253,
+            1316,
+            1755
+          ],
+          "angle": -0.35000000000000764,
+          "rows": 16,
+          "cols": 47,
+          "pitch_x": 24.42,
+          "pitch_y": 24.42,
+          "threshold": 0.42,
+          "uncertain": 132,
+          "fill": 0.548,
+          "review_selected": false
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n47",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n47/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n47_b1",
+          "box": [
+            142,
+            247,
+            1492,
+            1767
+          ],
+          "angle": -2.5,
+          "rows": 174,
+          "cols": 153,
+          "pitch_x": 8.79,
+          "pitch_y": 8.79,
+          "threshold": 0.71,
+          "uncertain": 9115,
+          "fill": 0.473,
+          "review_selected": false
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n48",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n48/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n48_b1",
+          "box": [
+            43,
+            290,
+            1431,
+            1674
+          ],
+          "angle": 0.8499999999999881,
+          "rows": 42,
+          "cols": 66,
+          "pitch_x": 19.22,
+          "pitch_y": 19.22,
+          "threshold": 0.294,
+          "uncertain": 213,
+          "fill": 0.755,
+          "review_selected": false
+        },
+        {
+          "name": "n48_b2",
+          "box": [
+            43,
+            290,
+            1431,
+            1674
+          ],
+          "angle": 0.8499999999999881,
+          "rows": 13,
+          "cols": 67,
+          "pitch_x": 19.22,
+          "pitch_y": 19.22,
+          "threshold": 0.294,
+          "uncertain": 68,
+          "fill": 0.776,
+          "review_selected": false
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n49",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n49/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n50",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n50/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2163
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n51",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n51/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1530,
+        2165
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n52",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n52/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n52_b1",
+          "box": [
+            79,
+            172,
+            1420,
+            1653
+          ],
+          "angle": 0.09999999999999076,
+          "rows": 152,
+          "cols": 140,
+          "pitch_x": 9.61,
+          "pitch_y": 9.61,
+          "threshold": 0.533,
+          "uncertain": 3382,
+          "fill": 0.389,
+          "review_selected": false
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n53",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n53/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n53_b1",
+          "box": [
+            103,
+            195,
+            1448,
+            1503
+          ],
+          "angle": -0.35000000000000764,
+          "rows": 29,
+          "cols": 31,
+          "pitch_x": 41.27,
+          "pitch_y": 41.27,
+          "threshold": 0.537,
+          "uncertain": 133,
+          "fill": 0.583,
+          "review_selected": false,
+          "review_note": "Review grid fit or region before publication."
+        }
+      ],
+      "status": "no publishable grid recovered on first pass",
+      "selection": "design page"
+    },
+    {
+      "page": "n54",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n54/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n54_b1",
+          "box": [
+            77,
+            200,
+            1417,
+            1447
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 45,
+          "cols": 50,
+          "pitch_x": 25.85,
+          "pitch_y": 25.85,
+          "threshold": 0.498,
+          "uncertain": 243,
+          "fill": 0.619,
+          "review_selected": false,
+          "review_note": "Review grid fit or region before publication."
+        }
+      ],
+      "status": "no publishable grid recovered on first pass",
+      "selection": "design page"
+    },
+    {
+      "page": "n55",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n55/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n55_b1",
+          "box": [
+            70,
+            201,
+            1470,
+            1584
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 41,
+          "cols": 79,
+          "pitch_x": 17.81,
+          "pitch_y": 17.81,
+          "threshold": 0.518,
+          "uncertain": 398,
+          "fill": 0.518,
+          "review_selected": true,
+          "grid_id": "vinciolo1589_55_p1"
+        },
+        {
+          "name": "n55_b2",
+          "box": [
+            70,
+            201,
+            1470,
+            1584
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 34,
+          "cols": 79,
+          "pitch_x": 17.81,
+          "pitch_y": 17.81,
+          "threshold": 0.518,
+          "uncertain": 510,
+          "fill": 0.512,
+          "review_selected": true,
+          "grid_id": "vinciolo1589_55_p2"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n56",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n56/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n56_b1",
+          "box": [
+            21,
+            226,
+            1409,
+            1561
+          ],
+          "angle": -0.5000000000000071,
+          "rows": 28,
+          "cols": 33,
+          "pitch_x": 41.38,
+          "pitch_y": 41.38,
+          "threshold": 0.518,
+          "uncertain": 121,
+          "fill": 0.609,
+          "review_selected": false,
+          "review_note": "Review grid fit or region before publication."
+        }
+      ],
+      "status": "no publishable grid recovered on first pass",
+      "selection": "design page"
+    },
+    {
+      "page": "n57",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n57/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n57_b1",
+          "box": [
+            99,
+            203,
+            1493,
+            1574
+          ],
+          "angle": -0.20000000000000817,
+          "rows": 53,
+          "cols": 52,
+          "pitch_x": 25.96,
+          "pitch_y": 25.96,
+          "threshold": 0.494,
+          "uncertain": 350,
+          "fill": 0.632,
+          "review_selected": false,
+          "review_note": "Review grid fit or region before publication."
+        }
+      ],
+      "status": "no publishable grid recovered on first pass",
+      "selection": "design page"
+    },
+    {
+      "page": "n58",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n58/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [],
+      "status": "no publishable grid recovered on first pass",
+      "selection": "design page"
+    },
+    {
+      "page": "n59",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n59/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n59_b1",
+          "box": [
+            81,
+            192,
+            1511,
+            1691
+          ],
+          "angle": -0.3000000000000078,
+          "rows": 68,
+          "cols": 72,
+          "pitch_x": 19.96,
+          "pitch_y": 19.96,
+          "threshold": 0.525,
+          "uncertain": 672,
+          "fill": 0.59,
+          "review_selected": true,
+          "grid_id": "vinciolo1589_59_p1"
+        },
+        {
+          "name": "n59_b2",
+          "box": [
+            81,
+            192,
+            1511,
+            1691
+          ],
+          "angle": -0.3000000000000078,
+          "rows": 7,
+          "cols": 72,
+          "pitch_x": 19.96,
+          "pitch_y": 19.96,
+          "threshold": 0.525,
+          "uncertain": 23,
+          "fill": 0.202,
+          "review_selected": false,
+          "review_note": "Review grid fit or region before publication."
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n60",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n60/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n60_b1",
+          "box": [
+            40,
+            284,
+            1436,
+            1640
+          ],
+          "angle": 0.1999999999999904,
+          "rows": 76,
+          "cols": 84,
+          "pitch_x": 16.81,
+          "pitch_y": 16.81,
+          "threshold": 0.514,
+          "uncertain": 905,
+          "fill": 0.613,
+          "review_selected": true,
+          "grid_id": "vinciolo1589_60_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n61",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n61/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n61_b1",
+          "box": [
+            62,
+            313,
+            1511,
+            1702
+          ],
+          "angle": 0.8499999999999881,
+          "rows": 30,
+          "cols": 32,
+          "pitch_x": 45.22,
+          "pitch_y": 45.22,
+          "threshold": 0.545,
+          "uncertain": 273,
+          "fill": 0.686,
+          "review_selected": false,
+          "review_note": "Review grid fit or region before publication."
+        }
+      ],
+      "status": "no publishable grid recovered on first pass",
+      "selection": "design page"
+    },
+    {
+      "page": "n62",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n62/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n62_b1",
+          "box": [
+            38,
+            292,
+            1440,
+            1673
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 49,
+          "cols": 50,
+          "pitch_x": 27.85,
+          "pitch_y": 27.85,
+          "threshold": 0.455,
+          "uncertain": 705,
+          "fill": 0.68,
+          "review_selected": false,
+          "review_note": "Review grid fit or region before publication."
+        }
+      ],
+      "status": "no publishable grid recovered on first pass",
+      "selection": "design page"
+    },
+    {
+      "page": "n63",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n63/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n63_b1",
+          "box": [
+            90,
+            252,
+            1511,
+            1681
+          ],
+          "angle": 0.8999999999999879,
+          "rows": 62,
+          "cols": 74,
+          "pitch_x": 19.16,
+          "pitch_y": 19.16,
+          "threshold": 0.522,
+          "uncertain": 708,
+          "fill": 0.635,
+          "review_selected": true,
+          "grid_id": "vinciolo1589_63_p1"
+        },
+        {
+          "name": "n63_b2",
+          "box": [
+            90,
+            252,
+            1511,
+            1681
+          ],
+          "angle": 0.8999999999999879,
+          "rows": 5,
+          "cols": 74,
+          "pitch_x": 19.16,
+          "pitch_y": 19.16,
+          "threshold": 0.522,
+          "uncertain": 117,
+          "fill": 0.608,
+          "review_selected": false,
+          "review_note": "Review grid fit or region before publication."
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n64",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n64/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n64_b1",
+          "box": [
+            54,
+            290,
+            1460,
+            1670
+          ],
+          "angle": 0.8999999999999879,
+          "rows": 69,
+          "cols": 71,
+          "pitch_x": 19.85,
+          "pitch_y": 19.85,
+          "threshold": 0.475,
+          "uncertain": 945,
+          "fill": 0.639,
+          "review_selected": true,
+          "grid_id": "vinciolo1589_64_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n65",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n65/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n65_b1",
+          "box": [
+            89,
+            292,
+            1511,
+            1698
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 35,
+          "cols": 39,
+          "pitch_x": 36.74,
+          "pitch_y": 36.74,
+          "threshold": 0.525,
+          "uncertain": 338,
+          "fill": 0.689,
+          "review_selected": false,
+          "review_note": "Review grid fit or region before publication."
+        }
+      ],
+      "status": "no publishable grid recovered on first pass",
+      "selection": "design page"
+    },
+    {
+      "page": "n66",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n66/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n66_b1",
+          "box": [
+            41,
+            287,
+            1462,
+            1672
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 70,
+          "cols": 72,
+          "pitch_x": 20.02,
+          "pitch_y": 20.02,
+          "threshold": 0.49,
+          "uncertain": 804,
+          "fill": 0.641,
+          "review_selected": true,
+          "grid_id": "vinciolo1589_66_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n67",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n67/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n67_b1",
+          "box": [
+            85,
+            293,
+            1488,
+            1689
+          ],
+          "angle": -0.5000000000000071,
+          "rows": 58,
+          "cols": 58,
+          "pitch_x": 24.08,
+          "pitch_y": 24.08,
+          "threshold": 0.459,
+          "uncertain": 974,
+          "fill": 0.622,
+          "review_selected": false,
+          "review_note": "Review grid fit or region before publication."
+        }
+      ],
+      "status": "no publishable grid recovered on first pass",
+      "selection": "design page"
+    },
+    {
+      "page": "n68",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n68/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n68_b1",
+          "box": [
+            40,
+            314,
+            1393,
+            1701
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 5,
+          "cols": 55,
+          "pitch_x": 24.79,
+          "pitch_y": 24.79,
+          "threshold": 0.522,
+          "uncertain": 89,
+          "fill": 0.502,
+          "review_selected": false,
+          "review_note": "Review grid fit or region before publication."
+        },
+        {
+          "name": "n68_b2",
+          "box": [
+            40,
+            314,
+            1393,
+            1701
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 41,
+          "cols": 55,
+          "pitch_x": 24.79,
+          "pitch_y": 24.79,
+          "threshold": 0.522,
+          "uncertain": 344,
+          "fill": 0.551,
+          "review_selected": true,
+          "grid_id": "vinciolo1589_68_p2"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n69",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n69/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n69_b1",
+          "box": [
+            152,
+            235,
+            1498,
+            1645
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 51,
+          "cols": 57,
+          "pitch_x": 23.69,
+          "pitch_y": 23.69,
+          "threshold": 0.522,
+          "uncertain": 486,
+          "fill": 0.578,
+          "review_selected": false,
+          "review_note": "Review grid fit or region before publication."
+        }
+      ],
+      "status": "no publishable grid recovered on first pass",
+      "selection": "design page"
+    },
+    {
+      "page": "n70",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n70/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n70_b1",
+          "box": [
+            54,
+            302,
+            1425,
+            1701
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 4,
+          "cols": 53,
+          "pitch_x": 25.62,
+          "pitch_y": 25.62,
+          "threshold": 0.478,
+          "uncertain": 79,
+          "fill": 0.509,
+          "review_selected": false,
+          "review_note": "Review grid fit or region before publication."
+        },
+        {
+          "name": "n70_b2",
+          "box": [
+            54,
+            302,
+            1425,
+            1701
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 38,
+          "cols": 53,
+          "pitch_x": 25.62,
+          "pitch_y": 25.62,
+          "threshold": 0.478,
+          "uncertain": 177,
+          "fill": 0.546,
+          "review_selected": true,
+          "grid_id": "vinciolo1589_70_p2"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n71",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n71/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n71_b1",
+          "box": [
+            128,
+            326,
+            1465,
+            1728
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 43,
+          "cols": 47,
+          "pitch_x": 28.78,
+          "pitch_y": 28.78,
+          "threshold": 0.463,
+          "uncertain": 141,
+          "fill": 0.569,
+          "review_selected": false,
+          "review_note": "Review grid fit or region before publication."
+        }
+      ],
+      "status": "no publishable grid recovered on first pass",
+      "selection": "design page"
+    },
+    {
+      "page": "n72",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n72/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n72_b1",
+          "box": [
+            50,
+            289,
+            1437,
+            1661
+          ],
+          "angle": -0.10000000000000853,
+          "rows": 52,
+          "cols": 52,
+          "pitch_x": 26.78,
+          "pitch_y": 26.78,
+          "threshold": 0.51,
+          "uncertain": 229,
+          "fill": 0.512,
+          "review_selected": true,
+          "grid_id": "vinciolo1589_72_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n73",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n73/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n73_b1",
+          "box": [
+            84,
+            258,
+            1487,
+            1641
+          ],
+          "angle": 0.24999999999999023,
+          "rows": 48,
+          "cols": 58,
+          "pitch_x": 24.1,
+          "pitch_y": 24.1,
+          "threshold": 0.502,
+          "uncertain": 436,
+          "fill": 0.577,
+          "review_selected": false,
+          "review_note": "Review grid fit or region before publication."
+        },
+        {
+          "name": "n73_b2",
+          "box": [
+            84,
+            258,
+            1487,
+            1641
+          ],
+          "angle": 0.24999999999999023,
+          "rows": 4,
+          "cols": 58,
+          "pitch_x": 24.1,
+          "pitch_y": 24.1,
+          "threshold": 0.502,
+          "uncertain": 8,
+          "fill": 0.004,
+          "review_selected": false,
+          "review_note": "Review grid fit or region before publication."
+        }
+      ],
+      "status": "no publishable grid recovered on first pass",
+      "selection": "design page"
+    },
+    {
+      "page": "n74",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n74/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n74_b1",
+          "box": [
+            29,
+            213,
+            1441,
+            1626
+          ],
+          "angle": -0.250000000000008,
+          "rows": 74,
+          "cols": 79,
+          "pitch_x": 17.76,
+          "pitch_y": 17.76,
+          "threshold": 0.51,
+          "uncertain": 769,
+          "fill": 0.527,
+          "review_selected": true,
+          "grid_id": "vinciolo1589_74_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n75",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n75/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n75_b1",
+          "box": [
+            78,
+            245,
+            1479,
+            1630
+          ],
+          "angle": -0.6000000000000068,
+          "rows": 91,
+          "cols": 93,
+          "pitch_x": 15.27,
+          "pitch_y": 15.27,
+          "threshold": 0.451,
+          "uncertain": 1689,
+          "fill": 0.616,
+          "review_selected": true,
+          "grid_id": "vinciolo1589_75_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n76",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n76/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n76_b1",
+          "box": [
+            30,
+            307,
+            1439,
+            1688
+          ],
+          "angle": -1.2000000000000046,
+          "rows": 77,
+          "cols": 79,
+          "pitch_x": 18.04,
+          "pitch_y": 18.04,
+          "threshold": 0.478,
+          "uncertain": 1730,
+          "fill": 0.567,
+          "review_selected": true,
+          "grid_id": "vinciolo1589_76_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n77",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n77/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n77_b1",
+          "box": [
+            84,
+            247,
+            1511,
+            1623
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 86,
+          "cols": 89,
+          "pitch_x": 15.96,
+          "pitch_y": 15.96,
+          "threshold": 0.502,
+          "uncertain": 1195,
+          "fill": 0.466,
+          "review_selected": true,
+          "grid_id": "vinciolo1589_77_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n78",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n78/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n78_b1",
+          "box": [
+            41,
+            298,
+            1393,
+            1589
+          ],
+          "angle": -0.35000000000000764,
+          "rows": 34,
+          "cols": 75,
+          "pitch_x": 17.69,
+          "pitch_y": 17.69,
+          "threshold": 0.541,
+          "uncertain": 518,
+          "fill": 0.542,
+          "review_selected": true,
+          "grid_id": "vinciolo1589_78_p1"
+        },
+        {
+          "name": "n78_b2",
+          "box": [
+            41,
+            298,
+            1393,
+            1589
+          ],
+          "angle": -0.35000000000000764,
+          "rows": 31,
+          "cols": 75,
+          "pitch_x": 17.69,
+          "pitch_y": 17.69,
+          "threshold": 0.541,
+          "uncertain": 372,
+          "fill": 0.523,
+          "review_selected": true,
+          "grid_id": "vinciolo1589_78_p2"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n79",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n79/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n79_b1",
+          "box": [
+            296,
+            226,
+            1403,
+            1497
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 42,
+          "cols": 37,
+          "pitch_x": 29.43,
+          "pitch_y": 29.43,
+          "threshold": 0.518,
+          "uncertain": 436,
+          "fill": 0.556,
+          "review_selected": false,
+          "review_note": "Review grid fit or region before publication."
+        }
+      ],
+      "status": "no publishable grid recovered on first pass",
+      "selection": "design page"
+    },
+    {
+      "page": "n80",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n80/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n80_b1",
+          "box": [
+            43,
+            256,
+            1461,
+            1441
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 5,
+          "cols": 131,
+          "pitch_x": 10.53,
+          "pitch_y": 10.53,
+          "threshold": 0.435,
+          "uncertain": 58,
+          "fill": 0.33,
+          "review_selected": false,
+          "review_note": "Review grid fit or region before publication."
+        },
+        {
+          "name": "n80_b2",
+          "box": [
+            43,
+            256,
+            1461,
+            1441
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 29,
+          "cols": 131,
+          "pitch_x": 10.53,
+          "pitch_y": 10.53,
+          "threshold": 0.435,
+          "uncertain": 185,
+          "fill": 0.417,
+          "review_selected": true,
+          "grid_id": "vinciolo1589_80_p2"
+        },
+        {
+          "name": "n80_b3",
+          "box": [
+            43,
+            256,
+            1461,
+            1441
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 49,
+          "cols": 131,
+          "pitch_x": 10.53,
+          "pitch_y": 10.53,
+          "threshold": 0.435,
+          "uncertain": 394,
+          "fill": 0.448,
+          "review_selected": true,
+          "grid_id": "vinciolo1589_80_p3"
+        },
+        {
+          "name": "n80_b4",
+          "box": [
+            43,
+            256,
+            1461,
+            1441
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 25,
+          "cols": 132,
+          "pitch_x": 10.53,
+          "pitch_y": 10.53,
+          "threshold": 0.435,
+          "uncertain": 584,
+          "fill": 0.17,
+          "review_selected": false,
+          "review_note": "Review grid fit or region before publication."
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n81",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n81/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n81_b1",
+          "box": [
+            171,
+            203,
+            1422,
+            1462
+          ],
+          "angle": 0.6999999999999886,
+          "rows": 88,
+          "cols": 87,
+          "pitch_x": 14.31,
+          "pitch_y": 14.31,
+          "threshold": 0.478,
+          "uncertain": 1042,
+          "fill": 0.524,
+          "review_selected": false,
+          "review_note": "Review grid fit or region before publication."
+        }
+      ],
+      "status": "candidate",
+      "review_note": "Diagonal ruling, blank practice grid, or outline; outside this square-cell pass.",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n82",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n82/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n82_b1",
+          "box": [
+            94,
+            329,
+            1232,
+            1689
+          ],
+          "angle": 0.3999999999999897,
+          "rows": 88,
+          "cols": 74,
+          "pitch_x": 15.45,
+          "pitch_y": 15.45,
+          "threshold": 0.494,
+          "uncertain": 1081,
+          "fill": 0.554,
+          "review_selected": false,
+          "review_note": "Review grid fit or region before publication."
+        }
+      ],
+      "status": "candidate",
+      "review_note": "Diagonal ruling, blank practice grid, or outline; outside this square-cell pass.",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n83",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n83/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n83_b1",
+          "box": [
+            244,
+            243,
+            1438,
+            1623
+          ],
+          "angle": -0.20000000000000817,
+          "rows": 6,
+          "cols": 66,
+          "pitch_x": 17.79,
+          "pitch_y": 17.79,
+          "threshold": 0.576,
+          "uncertain": 46,
+          "fill": 0.144,
+          "review_selected": false,
+          "review_note": "Review grid fit or region before publication."
+        },
+        {
+          "name": "n83_b2",
+          "box": [
+            244,
+            243,
+            1438,
+            1623
+          ],
+          "angle": -0.20000000000000817,
+          "rows": 70,
+          "cols": 65,
+          "pitch_x": 17.79,
+          "pitch_y": 17.79,
+          "threshold": 0.576,
+          "uncertain": 1039,
+          "fill": 0.528,
+          "review_selected": true,
+          "grid_id": "vinciolo1589_83_p2"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n84",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n84/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n84_b1",
+          "box": [
+            75,
+            337,
+            1422,
+            1615
+          ],
+          "angle": 0.4499999999999895,
+          "rows": 46,
+          "cols": 52,
+          "pitch_x": 26.06,
+          "pitch_y": 26.06,
+          "threshold": 0.529,
+          "uncertain": 301,
+          "fill": 0.557,
+          "review_selected": true,
+          "grid_id": "vinciolo1589_84_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n85",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n85/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n85_b1",
+          "box": [
+            75,
+            337,
+            1511,
+            1328
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 70,
+          "cols": 101,
+          "pitch_x": 14.27,
+          "pitch_y": 14.27,
+          "threshold": 0.478,
+          "uncertain": 1141,
+          "fill": 0.423,
+          "review_selected": true,
+          "grid_id": "vinciolo1589_85_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n86",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n86/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n86_b1",
+          "box": [
+            47,
+            331,
+            1411,
+            1635
+          ],
+          "angle": -1.1500000000000048,
+          "rows": 20,
+          "cols": 22,
+          "pitch_x": 60.47,
+          "pitch_y": 60.47,
+          "threshold": 0.506,
+          "uncertain": 107,
+          "fill": 0.607,
+          "review_selected": false,
+          "review_note": "Review grid fit or region before publication."
+        }
+      ],
+      "status": "no publishable grid recovered on first pass",
+      "selection": "design page"
+    },
+    {
+      "page": "n87",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n87/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n87_b1",
+          "box": [
+            69,
+            361,
+            1511,
+            1349
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 86,
+          "cols": 135,
+          "pitch_x": 10.59,
+          "pitch_y": 10.59,
+          "threshold": 0.459,
+          "uncertain": 1260,
+          "fill": 0.524,
+          "review_selected": true,
+          "grid_id": "vinciolo1589_87_p1"
+        },
+        {
+          "name": "n87_b2",
+          "box": [
+            69,
+            361,
+            1511,
+            1349
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 6,
+          "cols": 135,
+          "pitch_x": 10.59,
+          "pitch_y": 10.59,
+          "threshold": 0.459,
+          "uncertain": 39,
+          "fill": 0.075,
+          "review_selected": false,
+          "review_note": "Review grid fit or region before publication."
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n88",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n88/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n88_b1",
+          "box": [
+            79,
+            280,
+            1423,
+            1578
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 30,
+          "cols": 32,
+          "pitch_x": 41.65,
+          "pitch_y": 41.65,
+          "threshold": 0.522,
+          "uncertain": 202,
+          "fill": 0.608,
+          "review_selected": false,
+          "review_note": "Review grid fit or region before publication."
+        }
+      ],
+      "status": "no publishable grid recovered on first pass",
+      "selection": "design page"
+    },
+    {
+      "page": "n89",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n89/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n89_b1",
+          "box": [
+            68,
+            384,
+            1471,
+            1361
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 68,
+          "cols": 106,
+          "pitch_x": 13.13,
+          "pitch_y": 13.13,
+          "threshold": 0.471,
+          "uncertain": 1372,
+          "fill": 0.46,
+          "review_selected": true,
+          "grid_id": "vinciolo1589_89_p1"
+        },
+        {
+          "name": "n89_b2",
+          "box": [
+            68,
+            384,
+            1471,
+            1361
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 4,
+          "cols": 107,
+          "pitch_x": 13.13,
+          "pitch_y": 13.13,
+          "threshold": 0.471,
+          "uncertain": 0,
+          "fill": 0.0,
+          "review_selected": false,
+          "review_note": "Review grid fit or region before publication."
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n90",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n90/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n90_b1",
+          "box": [
+            36,
+            285,
+            1452,
+            1563
+          ],
+          "angle": 0.5499999999999892,
+          "rows": 40,
+          "cols": 44,
+          "pitch_x": 32.07,
+          "pitch_y": 32.07,
+          "threshold": 0.522,
+          "uncertain": 171,
+          "fill": 0.531,
+          "review_selected": false,
+          "review_note": "Review grid fit or region before publication."
+        }
+      ],
+      "status": "no publishable grid recovered on first pass",
+      "selection": "design page"
+    },
+    {
+      "page": "n91",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n91/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n91_b1",
+          "box": [
+            68,
+            401,
+            1490,
+            1338
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 89,
+          "cols": 133,
+          "pitch_x": 10.33,
+          "pitch_y": 10.33,
+          "threshold": 0.4,
+          "uncertain": 1017,
+          "fill": 0.48,
+          "review_selected": true,
+          "grid_id": "vinciolo1589_91_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n92",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n92/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n92_b1",
+          "box": [
+            51,
+            198,
+            1366,
+            1494
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 117,
+          "cols": 118,
+          "pitch_x": 11.16,
+          "pitch_y": 11.16,
+          "threshold": 0.62,
+          "uncertain": 1194,
+          "fill": 0.109,
+          "review_selected": false,
+          "review_note": "Review grid fit or region before publication."
+        }
+      ],
+      "status": "candidate",
+      "review_note": "Diagonal ruling, blank practice grid, or outline; outside this square-cell pass.",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n93",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n93/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n93_b1",
+          "box": [
+            81,
+            285,
+            1511,
+            1202
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 51,
+          "cols": 80,
+          "pitch_x": 17.69,
+          "pitch_y": 17.69,
+          "threshold": 0.569,
+          "uncertain": 1030,
+          "fill": 0.458,
+          "review_selected": true,
+          "grid_id": "vinciolo1589_93_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n94",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n94/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n94_b1",
+          "box": [
+            56,
+            195,
+            1361,
+            1490
+          ],
+          "angle": -0.35000000000000764,
+          "rows": 117,
+          "cols": 117,
+          "pitch_x": 11.16,
+          "pitch_y": 11.16,
+          "threshold": 0.647,
+          "uncertain": 1989,
+          "fill": 0.238,
+          "review_selected": false,
+          "review_note": "Review grid fit or region before publication."
+        }
+      ],
+      "status": "candidate",
+      "review_note": "Diagonal ruling, blank practice grid, or outline; outside this square-cell pass.",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n95",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n95/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n95_b1",
+          "box": [
+            50,
+            295,
+            1457,
+            1235
+          ],
+          "angle": -0.3000000000000078,
+          "rows": 48,
+          "cols": 73,
+          "pitch_x": 19.02,
+          "pitch_y": 19.02,
+          "threshold": 0.471,
+          "uncertain": 809,
+          "fill": 0.442,
+          "review_selected": true,
+          "grid_id": "vinciolo1589_95_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n96",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n96/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n96_b1",
+          "box": [
+            45,
+            163,
+            1360,
+            1470
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 95,
+          "cols": 96,
+          "pitch_x": 13.73,
+          "pitch_y": 13.73,
+          "threshold": 0.439,
+          "uncertain": 283,
+          "fill": 0.156,
+          "review_selected": false,
+          "review_note": "Review grid fit or region before publication."
+        }
+      ],
+      "status": "candidate",
+      "review_note": "Diagonal ruling, blank practice grid, or outline; outside this square-cell pass.",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n97",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n97/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n97_b1",
+          "box": [
+            84,
+            343,
+            1475,
+            1311
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 67,
+          "cols": 105,
+          "pitch_x": 13.12,
+          "pitch_y": 13.12,
+          "threshold": 0.557,
+          "uncertain": 1794,
+          "fill": 0.396,
+          "review_selected": true,
+          "grid_id": "vinciolo1589_97_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n98",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n98/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n98_b1",
+          "box": [
+            27,
+            138,
+            1383,
+            1419
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 93,
+          "cols": 99,
+          "pitch_x": 13.73,
+          "pitch_y": 13.73,
+          "threshold": 0.718,
+          "uncertain": 767,
+          "fill": 0.295,
+          "review_selected": false,
+          "review_note": "Review grid fit or region before publication."
+        }
+      ],
+      "status": "candidate",
+      "review_note": "Diagonal ruling, blank practice grid, or outline; outside this square-cell pass.",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n99",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n99/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n99_b1",
+          "box": [
+            51,
+            330,
+            1497,
+            1304
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 82,
+          "cols": 126,
+          "pitch_x": 11.41,
+          "pitch_y": 11.41,
+          "threshold": 0.451,
+          "uncertain": 1600,
+          "fill": 0.464,
+          "review_selected": true,
+          "grid_id": "vinciolo1589_99_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n100",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n100/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n100_b1",
+          "box": [
+            29,
+            272,
+            1389,
+            1527
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 19,
+          "cols": 18,
+          "pitch_x": 66.47,
+          "pitch_y": 66.47,
+          "threshold": 0.471,
+          "uncertain": 91,
+          "fill": 0.365,
+          "review_selected": false,
+          "review_note": "Review grid fit or region before publication."
+        }
+      ],
+      "status": "no publishable grid recovered on first pass",
+      "selection": "design page"
+    },
+    {
+      "page": "n101",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n101/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n101_b1",
+          "box": [
+            78,
+            286,
+            1511,
+            1279
+          ],
+          "angle": -0.10000000000000853,
+          "rows": 4,
+          "cols": 108,
+          "pitch_x": 13.35,
+          "pitch_y": 13.35,
+          "threshold": 0.506,
+          "uncertain": 1,
+          "fill": 0.0,
+          "review_selected": false,
+          "review_note": "Review grid fit or region before publication."
+        },
+        {
+          "name": "n101_b2",
+          "box": [
+            78,
+            286,
+            1511,
+            1279
+          ],
+          "angle": -0.10000000000000853,
+          "rows": 11,
+          "cols": 108,
+          "pitch_x": 13.35,
+          "pitch_y": 13.35,
+          "threshold": 0.506,
+          "uncertain": 173,
+          "fill": 0.414,
+          "review_selected": false,
+          "review_note": "Review grid fit or region before publication."
+        },
+        {
+          "name": "n101_b3",
+          "box": [
+            78,
+            286,
+            1511,
+            1279
+          ],
+          "angle": -0.10000000000000853,
+          "rows": 46,
+          "cols": 108,
+          "pitch_x": 13.35,
+          "pitch_y": 13.35,
+          "threshold": 0.506,
+          "uncertain": 806,
+          "fill": 0.42,
+          "review_selected": true,
+          "grid_id": "vinciolo1589_101_p3"
+        },
+        {
+          "name": "n101_b4",
+          "box": [
+            78,
+            286,
+            1511,
+            1279
+          ],
+          "angle": -0.10000000000000853,
+          "rows": 8,
+          "cols": 108,
+          "pitch_x": 13.35,
+          "pitch_y": 13.35,
+          "threshold": 0.506,
+          "uncertain": 162,
+          "fill": 0.436,
+          "review_selected": false,
+          "review_note": "Review grid fit or region before publication."
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n102",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n102/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n102_b1",
+          "box": [
+            0,
+            280,
+            1411,
+            1546
+          ],
+          "angle": -0.3000000000000078,
+          "rows": 41,
+          "cols": 49,
+          "pitch_x": 28.7,
+          "pitch_y": 28.7,
+          "threshold": 0.525,
+          "uncertain": 255,
+          "fill": 0.576,
+          "review_selected": false,
+          "review_note": "Review grid fit or region before publication."
+        }
+      ],
+      "status": "no publishable grid recovered on first pass",
+      "selection": "design page"
+    },
+    {
+      "page": "n103",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n103/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n103_b1",
+          "box": [
+            86,
+            337,
+            1484,
+            1295
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 20,
+          "cols": 30,
+          "pitch_x": 45.15,
+          "pitch_y": 45.15,
+          "threshold": 0.427,
+          "uncertain": 165,
+          "fill": 0.513,
+          "review_selected": false,
+          "review_note": "Review grid fit or region before publication."
+        }
+      ],
+      "status": "no publishable grid recovered on first pass",
+      "selection": "design page"
+    },
+    {
+      "page": "n104",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n104/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [],
+      "status": "no publishable grid recovered on first pass",
+      "selection": "design page"
+    },
+    {
+      "page": "n105",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n105/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n105_b1",
+          "box": [
+            71,
+            345,
+            1495,
+            1314
+          ],
+          "angle": 0.599999999999989,
+          "rows": 36,
+          "cols": 53,
+          "pitch_x": 27.26,
+          "pitch_y": 27.26,
+          "threshold": 0.549,
+          "uncertain": 410,
+          "fill": 0.524,
+          "review_selected": true,
+          "grid_id": "vinciolo1589_105_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n106",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n106/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n106_b1",
+          "box": [
+            69,
+            254,
+            1460,
+            1567
+          ],
+          "angle": -0.3000000000000078,
+          "rows": 74,
+          "cols": 78,
+          "pitch_x": 17.88,
+          "pitch_y": 17.88,
+          "threshold": 0.533,
+          "uncertain": 849,
+          "fill": 0.586,
+          "review_selected": true,
+          "grid_id": "vinciolo1589_106_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n107",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n107/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n107_b1",
+          "box": [
+            47,
+            599,
+            1482,
+            1294
+          ],
+          "angle": -0.20000000000000817,
+          "rows": 40,
+          "cols": 82,
+          "pitch_x": 17.36,
+          "pitch_y": 17.36,
+          "threshold": 0.396,
+          "uncertain": 688,
+          "fill": 0.455,
+          "review_selected": true,
+          "grid_id": "vinciolo1589_107_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n108",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n108/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n108_b1",
+          "box": [
+            32,
+            255,
+            1434,
+            1537
+          ],
+          "angle": -0.4500000000000073,
+          "rows": 13,
+          "cols": 43,
+          "pitch_x": 32.74,
+          "pitch_y": 32.74,
+          "threshold": 0.549,
+          "uncertain": 57,
+          "fill": 0.504,
+          "review_selected": false,
+          "review_note": "Review grid fit or region before publication."
+        },
+        {
+          "name": "n108_b2",
+          "box": [
+            32,
+            255,
+            1434,
+            1537
+          ],
+          "angle": -0.4500000000000073,
+          "rows": 15,
+          "cols": 43,
+          "pitch_x": 32.74,
+          "pitch_y": 32.74,
+          "threshold": 0.549,
+          "uncertain": 65,
+          "fill": 0.541,
+          "review_selected": false,
+          "review_note": "Review grid fit or region before publication."
+        }
+      ],
+      "status": "no publishable grid recovered on first pass",
+      "selection": "design page"
+    },
+    {
+      "page": "n109",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n109/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n109_sheet",
+          "box": [
+            59,
+            249,
+            1480,
+            1328
+          ],
+          "angle": 0.09999999999999076,
+          "rows": 60,
+          "cols": 80,
+          "pitch_x": 17.86,
+          "pitch_y": 17.86,
+          "threshold": 0.494,
+          "uncertain": 630,
+          "fill": 0.38,
+          "review_selected": true,
+          "grid_id": "vinciolo1589_109_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "review_note": "Counted alphabet retained as a whole sheet; letter extraction belongs in Stafróf.",
+      "selection": "design page"
+    },
+    {
+      "page": "n110",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n110/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n110_b1",
+          "box": [
+            42,
+            269,
+            1420,
+            1556
+          ],
+          "angle": -0.40000000000000746,
+          "rows": 25,
+          "cols": 53,
+          "pitch_x": 26.08,
+          "pitch_y": 26.08,
+          "threshold": 0.537,
+          "uncertain": 116,
+          "fill": 0.549,
+          "review_selected": true,
+          "grid_id": "vinciolo1589_110_p1"
+        },
+        {
+          "name": "n110_b2",
+          "box": [
+            42,
+            269,
+            1420,
+            1556
+          ],
+          "angle": -0.40000000000000746,
+          "rows": 20,
+          "cols": 53,
+          "pitch_x": 26.08,
+          "pitch_y": 26.08,
+          "threshold": 0.537,
+          "uncertain": 154,
+          "fill": 0.524,
+          "review_selected": true,
+          "grid_id": "vinciolo1589_110_p2"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n111",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n111/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n111_b1",
+          "box": [
+            75,
+            391,
+            1469,
+            1345
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 21,
+          "cols": 30,
+          "pitch_x": 45.11,
+          "pitch_y": 45.11,
+          "threshold": 0.4,
+          "uncertain": 138,
+          "fill": 0.514,
+          "review_selected": false,
+          "review_note": "Review grid fit or region before publication."
+        }
+      ],
+      "status": "no publishable grid recovered on first pass",
+      "selection": "design page"
+    },
+    {
+      "page": "n112",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n112/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n112_b1",
+          "box": [
+            76,
+            296,
+            1409,
+            1575
+          ],
+          "angle": -0.10000000000000853,
+          "rows": 28,
+          "cols": 32,
+          "pitch_x": 42.54,
+          "pitch_y": 42.54,
+          "threshold": 0.514,
+          "uncertain": 130,
+          "fill": 0.583,
+          "review_selected": false,
+          "review_note": "Review grid fit or region before publication."
+        }
+      ],
+      "status": "no publishable grid recovered on first pass",
+      "selection": "design page"
+    },
+    {
+      "page": "n113",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n113/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n113_b1",
+          "box": [
+            74,
+            317,
+            1511,
+            1373
+          ],
+          "angle": -0.10000000000000853,
+          "rows": 73,
+          "cols": 107,
+          "pitch_x": 13.34,
+          "pitch_y": 13.34,
+          "threshold": 0.502,
+          "uncertain": 1112,
+          "fill": 0.438,
+          "review_selected": true,
+          "grid_id": "vinciolo1589_113_p1"
+        },
+        {
+          "name": "n113_b2",
+          "box": [
+            74,
+            317,
+            1511,
+            1373
+          ],
+          "angle": -0.10000000000000853,
+          "rows": 5,
+          "cols": 107,
+          "pitch_x": 13.34,
+          "pitch_y": 13.34,
+          "threshold": 0.502,
+          "uncertain": 2,
+          "fill": 0.002,
+          "review_selected": false,
+          "review_note": "Review grid fit or region before publication."
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n114",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n114/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n114_b1",
+          "box": [
+            67,
+            256,
+            1422,
+            1557
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 69,
+          "cols": 76,
+          "pitch_x": 17.83,
+          "pitch_y": 17.83,
+          "threshold": 0.576,
+          "uncertain": 947,
+          "fill": 0.582,
+          "review_selected": true,
+          "grid_id": "vinciolo1589_114_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n115",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n115/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n115_b1",
+          "box": [
+            153,
+            277,
+            1511,
+            1554
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 64,
+          "cols": 75,
+          "pitch_x": 17.98,
+          "pitch_y": 17.98,
+          "threshold": 0.545,
+          "uncertain": 836,
+          "fill": 0.624,
+          "review_selected": true,
+          "grid_id": "vinciolo1589_115_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n116",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n116/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n116_b1",
+          "box": [
+            93,
+            271,
+            1396,
+            1516
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 28,
+          "cols": 30,
+          "pitch_x": 40.53,
+          "pitch_y": 40.53,
+          "threshold": 0.51,
+          "uncertain": 124,
+          "fill": 0.631,
+          "review_selected": false,
+          "review_note": "Review grid fit or region before publication."
+        }
+      ],
+      "status": "no publishable grid recovered on first pass",
+      "selection": "design page"
+    },
+    {
+      "page": "n117",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n117/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n117_b1",
+          "box": [
+            135,
+            273,
+            1459,
+            1536
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 19,
+          "cols": 21,
+          "pitch_x": 62.74,
+          "pitch_y": 62.74,
+          "threshold": 0.475,
+          "uncertain": 113,
+          "fill": 0.546,
+          "review_selected": false,
+          "review_note": "Review grid fit or region before publication."
+        }
+      ],
+      "status": "no publishable grid recovered on first pass",
+      "selection": "design page"
+    },
+    {
+      "page": "n118",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n118/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n118_b1",
+          "box": [
+            65,
+            285,
+            1380,
+            1571
+          ],
+          "angle": -0.9500000000000055,
+          "rows": 70,
+          "cols": 76,
+          "pitch_x": 17.57,
+          "pitch_y": 17.57,
+          "threshold": 0.525,
+          "uncertain": 356,
+          "fill": 0.543,
+          "review_selected": true,
+          "grid_id": "vinciolo1589_118_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n119",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n119/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n119_b1",
+          "box": [
+            107,
+            314,
+            1417,
+            1601
+          ],
+          "angle": -0.40000000000000746,
+          "rows": 70,
+          "cols": 72,
+          "pitch_x": 17.88,
+          "pitch_y": 17.88,
+          "threshold": 0.518,
+          "uncertain": 380,
+          "fill": 0.52,
+          "review_selected": true,
+          "grid_id": "vinciolo1589_119_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n120",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n120/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [
+        {
+          "name": "n120_b1",
+          "box": [
+            103,
+            291,
+            1417,
+            1573
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 70,
+          "cols": 75,
+          "pitch_x": 17.37,
+          "pitch_y": 17.37,
+          "threshold": 0.522,
+          "uncertain": 330,
+          "fill": 0.529,
+          "review_selected": true,
+          "grid_id": "vinciolo1589_120_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n121",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n121/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2165
+      ],
+      "candidates": [],
+      "status": "no publishable grid recovered on first pass",
+      "selection": "design page"
+    },
+    {
+      "page": "n122",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n122/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2165
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n123",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n123/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n124",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n124/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1511,
+        2089
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n125",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n125/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1655,
+        2278
+      ],
+      "candidates": [
+        {
+          "name": "n125_b1",
+          "box": [
+            0,
+            0,
+            1655,
+            2278
+          ],
+          "angle": 2.4999999999999822,
+          "rows": 167,
+          "cols": 121,
+          "pitch_x": 13.6,
+          "pitch_y": 13.6,
+          "threshold": 0.31,
+          "uncertain": 3207,
+          "fill": 0.362,
+          "review_selected": false
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n126",
+      "scan_page_type": "Cover",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n126/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1872,
+        2808
+      ],
+      "candidates": [
+        {
+          "name": "n126_b1",
+          "box": [
+            0,
+            0,
+            1872,
+            2808
+          ],
+          "angle": -2.5,
+          "rows": 84,
+          "cols": 95,
+          "pitch_x": 19.68,
+          "pitch_y": 19.68,
+          "threshold": 0.384,
+          "uncertain": 563,
+          "fill": 0.675,
+          "review_selected": false
+        },
+        {
+          "name": "n126_b2",
+          "box": [
+            0,
+            0,
+            1872,
+            2808
+          ],
+          "angle": -2.5,
+          "rows": 11,
+          "cols": 95,
+          "pitch_x": 19.68,
+          "pitch_y": 19.68,
+          "threshold": 0.384,
+          "uncertain": 165,
+          "fill": 0.778,
+          "review_selected": false
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n127",
+      "scan_page_type": "Color Card",
+      "source": "https://archive.org/details/lessingvliersetn00vinc/page/n127/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1872,
+        2808
+      ],
+      "candidates": [
+        {
+          "name": "n127_b1",
+          "box": [
+            0,
+            0,
+            1872,
+            2808
+          ],
+          "angle": -2.5,
+          "rows": 84,
+          "cols": 95,
+          "pitch_x": 19.68,
+          "pitch_y": 19.68,
+          "threshold": 0.384,
+          "uncertain": 563,
+          "fill": 0.675,
+          "review_selected": false
+        },
+        {
+          "name": "n127_b2",
+          "box": [
+            0,
+            0,
+            1872,
+            2808
+          ],
+          "angle": -2.5,
+          "rows": 11,
+          "cols": 95,
+          "pitch_x": 19.68,
+          "pitch_y": 19.68,
+          "threshold": 0.384,
+          "uncertain": 165,
+          "fill": 0.778,
+          "review_selected": false
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    }
+  ]
+}
