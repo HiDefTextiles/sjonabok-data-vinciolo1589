@@ -11,3 +11,8 @@ We read the [Internet Archive scan](https://archive.org/details/lessingvliersetn
 [Edition candidates](books/edition_candidates.csv) lists the folios for this copy cited in *Vinciolo—36 Years*. Folio and cell-level matching remain to be reviewed. The [1588 dataset](https://github.com/HiDefTextiles/sjonabok-data-vinciolo1588) covers a different edition of the work.
 
 Public-domain designs. Source scans are linked. [Holding institution record](https://maca.contentdm.oclc.org/digital/collection/p16245coll11/id/62566).
+
+The gallery shows 2 visually checked reconstruction pairs. The
+[comparison ledger](books/comparisons.csv) links the original scan and
+reconstruction. Where available it records the historical concordance folio.
+Pairs with uncertain cell alignment appear without a difference overlay.

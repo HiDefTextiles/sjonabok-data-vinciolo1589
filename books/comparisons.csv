@@ -1,0 +1,3 @@
+chart,scan_url,reference_url,reference_grid,reference_chart,original_folio,index_url,reference_dx,reference_dy,reference_year,review_iou,review_mode
+vinciolo1589_80_p2,https://archive.org/details/lessingvliersetn00vinc/page/n80/mode/1up,https://archive.org/details/Vinciolo36Years3/page/n41/mode/1up,vinciolo36-rc10.txt,RC10,p ii j,https://archive.org/details/Vinciolo36Years3/page/n84/mode/1up,-1,1,2016,0.902,whole
+vinciolo1589_80_p3,https://archive.org/details/lessingvliersetn00vinc/page/n80/mode/1up,https://archive.org/details/Vinciolo36Years3/page/n41/mode/1up,vinciolo36-rc11.txt,RC11,p ii j lower,https://archive.org/details/Vinciolo36Years3/page/n84/mode/1up,,,2016,0.7033,whole
