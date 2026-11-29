@@ -3437,8 +3437,42 @@
         }
       ],
       "status": "candidate",
-      "review_note": "Diagonal ruling, blank practice grid, or outline; outside this square-cell pass.",
-      "selection": "outside first-pass counted selection"
+      "review_note": "Counted-cell arches on a printed grid, confirmed against CEPR M06.",
+      "selection": "outside first-pass counted selection",
+      "panel_readings": [
+        {
+          "grid_id": "vinciolo1589_96_p1",
+          "panel": "M06 motif",
+          "scan_url": "https://archive.org/details/lessingvliersetn00vinc/page/n96/mode/1up",
+          "source_cell_box": [
+            1,
+            5,
+            95,
+            80
+          ],
+          "rows": 75,
+          "cols": 94,
+          "parent_fit": {
+            "name": "n96_b1",
+            "box": [
+              45,
+              163,
+              1360,
+              1470
+            ],
+            "angle": -8.881784197001252e-15,
+            "rows": 95,
+            "cols": 96,
+            "pitch_x": 13.73,
+            "pitch_y": 13.73,
+            "threshold": 0.439,
+            "uncertain": 283,
+            "fill": 0.156,
+            "review_selected": false,
+            "review_note": "Review grid fit or region before publication."
+          }
+        }
+      ]
     },
     {
       "page": "n97",
