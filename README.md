@@ -1,6 +1,6 @@
 # Les Singuliers et Nouveaux Pourtraicts (1589)
 
-The [draft TXT gallery](https://hideftextiles.github.io/sjonabok-data-vinciolo1589/) contains 42 draft grids from 37 pages. The first-pass report covers all 128 scan pages. Candidate grid fit and motif boundaries still need review.
+The [draft TXT gallery](https://hideftextiles.github.io/sjonabok-data-vinciolo1589/) contains 43 draft grids from 37 pages. The first-pass report covers all 128 scan pages. Candidate grid fit and motif boundaries still need review.
 
 This is the Clark Art Institute copy cited in the CEPR concordance, with the imprint dated 1589. Its first title page is missing. The local holding record is linked alongside the full Archive scan.
 
@@ -16,3 +16,6 @@ The gallery shows 3 visually checked reconstruction pairs. The
 [comparison ledger](books/comparisons.csv) links the original scan and
 reconstruction. Where available it records the historical concordance folio.
 Pairs with uncertain cell alignment appear without a difference overlay.
+
+M08 matches the repeating panel on q i j v (scan n87). The gallery
+compares a 36-column excerpt after vertical reflection.

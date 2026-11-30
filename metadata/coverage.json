@@ -3119,7 +3119,27 @@
         }
       ],
       "status": "first-pass grid available",
-      "selection": "design page"
+      "selection": "design page",
+      "panel_readings": [
+        {
+          "grid_id": "vinciolo1589_87_p2",
+          "panel": "M08",
+          "scan_url": "https://archive.org/details/lessingvliersetn00vinc/page/n87/mode/1up",
+          "derived_from": "vinciolo1589_87_p1.txt",
+          "source_cell_box": [
+            95,
+            10,
+            131,
+            85
+          ],
+          "transform": [
+            "flip vertical"
+          ],
+          "reference_window": "last 36 columns after trimming the lower grid",
+          "rows": 75,
+          "cols": 36
+        }
+      ]
     },
     {
       "page": "n88",
