@@ -3290,7 +3290,27 @@
         }
       ],
       "status": "first-pass grid available",
-      "selection": "design page"
+      "selection": "design page",
+      "panel_readings": [
+        {
+          "grid_id": "vinciolo1589_91_p2",
+          "panel": "M07",
+          "scan_url": "https://archive.org/details/lessingvliersetn00vinc/page/n91/mode/1up",
+          "derived_from": "vinciolo1589_91_p1.txt",
+          "source_cell_box": [
+            3,
+            6,
+            131,
+            86
+          ],
+          "transform": [
+            "flip vertical"
+          ],
+          "reference_window": "upper chart, blank margins trimmed",
+          "rows": 80,
+          "cols": 128
+        }
+      ]
     },
     {
       "page": "n92",
