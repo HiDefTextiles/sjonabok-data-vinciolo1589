@@ -22,3 +22,14 @@ compares a 36-column excerpt after vertical reflection.
 
 M07 matches the repeating panel on q iii j v (scan n91). The gallery
 compares the grid after vertical reflection.
+
+## Licence
+
+The grids, previews and metadata in this repository are released under the
+[Creative Commons Attribution 4.0 International licence (CC BY 4.0)](LICENSE).
+Credit: *Helga Ingimundardóttir, Háskóli Íslands (HiDef Textiles)*, and name the
+source shown above.
+
+The source manuscript or book is in the public domain. Photographs and scans of it
+are not covered by this licence: they keep the terms of the institution that holds
+them, as stated above.
